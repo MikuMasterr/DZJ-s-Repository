@@ -1,0 +1,6 @@
+path: G:/dfire
+train: splits/train_quick.txt
+val: splits/val_quick.txt
+names:
+  0: fire
+  1: smoke

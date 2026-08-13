@@ -1,0 +1,10 @@
+Use the SAME environment that produced your existing YOLO11/P2/BiFPN results.
+Do NOT blindly run `pip install -U ultralytics`.
+
+Expected existing packages:
+- torch
+- ultralytics
+- pyyaml
+- numpy
+
+This package intentionally does not pin or upgrade Ultralytics because changing the version would invalidate a fair ablation comparison with your old runs.
